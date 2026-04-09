@@ -41,7 +41,6 @@ open-strategy-framework/
 │   └── STRATEGY-FRAMEWORK-SPEC.md  ← formal specification with academic references
 ├── prompts/
 │   └── system-prompt.md       ← ready-to-use system prompt for any LLM
-├── examples/                  ← community case studies (contribute yours!)
 └── FEEDBACK.md                ← how to give feedback
 ```
 
@@ -77,10 +76,6 @@ The specification defines:
 - **Quality criteria** — 8 measurable criteria to evaluate strategy output
 
 See the [full specification](spec/STRATEGY-FRAMEWORK-SPEC.md).
-
-## Examples
-
-Examples directory is ready for community case studies. Try the framework on your real case and [submit it](FEEDBACK.md).
 
 ## Contributing
 
